@@ -8,11 +8,11 @@
 
 MiniCity 是一款用 Three.js、React 和 Vite 开发的 3D 微缩城市模拟游戏。新城从 156 位居民和 100 个地块开始。居民的出勤影响工资，店铺的经营影响就业，街区的地价影响房租。你可以调整公交、规划街区，也可以按 `C` 隐藏界面，看看这座城自己会变成什么样。
 
-[运行游戏](#运行) · [操作指南](#试着陪一个人过一天) · [完整开发 Prompt](AGENTS.md) · [Prompt 历史](PROMPT.md) · [Apache-2.0](LICENSE)
+[在线游玩](https://minicity.aicoding101.app/) · [本地运行](#运行) · [操作指南](#试着陪一个人过一天) · [完整开发 Prompt](AGENTS.md) · [Prompt 历史](PROMPT.md) · [Apache-2.0](LICENSE)
 
 ## 运行
 
-在支持 WebGL 2 的现代桌面浏览器中游玩。开发时使用 Node.js 22.12 或更新版本与 npm。
+可直接访问 [https://minicity.aicoding101.app/](https://minicity.aicoding101.app/)，在支持 WebGL 2 的现代桌面浏览器中游玩。本地开发时使用 Node.js 22.12 或更新版本与 npm。
 
 ```sh
 git clone https://github.com/XunMengWinter/MiniCity-6.3Astra.git
