@@ -1,0 +1,24 @@
+# Dependencies and local build output
+node_modules/
+dist/
+.vite/
+coverage/
+test-results/
+playwright-report/
+.playwright-cli/
+output/playwright/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.log
+
+# Editors and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+{
+  "name": "minicity-6.3astra",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XunMengWinter/MiniCity-6.3Astra.git"
+  },
+  "description": "小小人间 · 3D 城市生活模拟",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write src tests scripts index.html",
+    "test:e2e": "node scripts/game-check.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "vite": "^8.4.2"
+  }
+}
